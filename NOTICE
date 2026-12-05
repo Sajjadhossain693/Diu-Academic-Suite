@@ -1,0 +1,10 @@
+DIU Academic Suite
+Copyright (c) 2026 sajjadhossain693
+
+Author: sajjadhossain693
+Official repository: https://github.com/Sajjadhossain693/Diu-Academic-Suite
+License: MIT (see LICENSE)
+
+Every copy or substantial portion of this software must keep the copyright notice above and the
+MIT permission notice in LICENSE. Intended for educational use; see the Disclaimer in README.md.
+Check whether a copy is the original release: python scripts/verify.py

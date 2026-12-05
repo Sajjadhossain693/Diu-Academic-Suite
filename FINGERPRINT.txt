@@ -1,0 +1,4 @@
+DIU Academic Suite by sajjadhossain693
+https://github.com/Sajjadhossain693/Diu-Academic-Suite
+Release fingerprint (SHA-256 of CHECKSUMS.sha256):
+33cc4c5336781ca148cd6b408780703e3cb483f81f013e616c5b70d46ed22474
